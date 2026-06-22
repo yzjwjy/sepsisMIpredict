@@ -1,0 +1,14 @@
+Package: sepsisMIpredict
+Type: Package
+Title: Predict Metabolism-Immune Subtypes in Sepsis
+Version: 0.1.0
+Authors@R: person(given = "Wen", family = "Jiang", role = c("aut", "cre"), email = "yzjwjy@outlook.com")
+Description: Predicts metabolism-immune subtypes in sepsis using an embedded transcriptomic machine-learning model.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+    stats,
+    utils,
+    sva,
+    e1071
